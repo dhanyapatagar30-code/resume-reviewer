@@ -1,0 +1,35 @@
+{
+  "name": "resume-reviewer-server",
+  "version": "3.1.0",
+  "description": "Resume Reviewer API: auth, AI resume scoring, job matching, cover letters, interview prep, history, PDF reports",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js",
+    "test": "node --test \"test/**/*.test.js\"",
+    "mock-ai": "node scripts/mock-openai.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "better-sqlite3": "^13.2.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mammoth": "^1.13.1",
+    "multer": "^2.5.0",
+    "nodemailer": "^10.6.7",
+    "openai": "^4.60.0",
+    "pdfkit": "^0.15.0",
+    "unpdf": "^3.1.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

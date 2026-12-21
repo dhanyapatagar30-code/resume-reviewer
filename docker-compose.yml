@@ -1,0 +1,16 @@
+services:
+  app:
+    build: .
+    ports:
+      - "5000:5000"
+    env_file: server/.env        # copy server/.env.example to server/.env and fill it in
+    environment:
+      NODE_ENV: production
+      CLIENT_URL: http://localhost:5000
+      CORS_ORIGINS: ""            # same origin, so no CORS needed
+    volumes:
+      - resume-data:/data         # keeps accounts and scans between restarts
+    restart: unless-stopped
+
+volumes:
+  resume-data:
